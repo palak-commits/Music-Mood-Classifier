@@ -1,0 +1,4 @@
+song,artist,lyrics,word_count,char_count,genre,cleaned_lyrics,vocab_richness
+Song 1,Artist A,Sample lyrics here,150,750,Pop,sample lyrics here,0.65
+Song 2,Artist B,More sample lyrics,200,1000,Rock,more sample lyrics,0.72
+Song 3,Artist C,Another song lyrics,180,900,Hip-Hop,another song lyrics,0.58
